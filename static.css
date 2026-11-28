@@ -1,0 +1,609 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:wght@0,400;0,700;1,700&family=Playfair+Display:wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+.atlas-mp1 {
+    background-image: url("https://i.pinimg.com/736x/88/30/eb/8830eb5589258ecb2ca807179562458d.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-family: "Bree Serif", serif;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.p1 {
+    font-size: 34px;
+}
+
+.h1 {
+    font-size: 100px;
+}
+
+.b1 {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    height: 50px;
+    width: 220px;
+    color: white;
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+    background-color: transparent;
+    font-size: 14px;
+}
+
+.nav {
+    color: white;
+    font-weight: bold;
+}
+
+.bl {
+    color: black;
+    font-size: 10px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.navbar-brand:hover {
+    color: white;
+}
+
+.brand-icon {
+    color: #c6a36a;
+    font-size: 28px;
+    margin-right: 10px;
+}
+
+.brand-dot {
+    color: #c6a36a;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-link {
+    color: white;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #c6a36a;
+}
+
+.inquire-link {
+    border: 1px solid white;
+    padding: 12px 15px;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+.nav-toggle-label {
+    display: none;
+}
+
+
+.hero-content {
+    max-width: 750px;
+    margin: 70px auto;
+    text-align: center;
+}
+
+.hero-description {
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.hero-line {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.bl {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-family: "Roboto", sans-serif;
+}
+
+.bl p {
+    font-size: 10px;
+}
+
+.hero-index {
+    color: white;
+    font-size: 10px;
+}
+
+.atlas-mp2 {
+    background-color: white;
+    min-height: 100vh;
+    width: 100%;
+    padding: 50px;
+}
+
+.philosophy-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.philosophy-text {
+    width: 55%;
+}
+
+.philosophy-image {
+    width: 45%;
+}
+
+.image2 {
+    height: 450px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.op {
+    color: red;
+    font-family: "Roboto", sans-serif;
+}
+
+.op1 {
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    font-size: 34px;
+}
+
+.op2 {
+    font-family: sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.op3 {
+    font-family: "Cambria", serif;
+    font-size: 18px;
+}
+
+.op4 {
+    color: gray;
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+
+.image-caption {
+    color: gray;
+    font-size: 10px;
+}
+
+
+
+
+.atlas-mp3 {
+    background-color: #2b1e1b;
+    min-height: 70vh;
+    width: 100%;
+    background-size: cover;
+    padding: 40px;
+}
+
+.rp {
+    color: red;
+    font-size: 16px;
+    font-family: "Roboto", sans-serif;
+}
+
+.rp1 {
+    color: white;
+    font-weight: bold;
+    font-size: 40px;
+    font-family: "Cambria", serif;
+}
+
+
+
+
+.expedition-heading {
+    margin-bottom: 30px;
+}
+
+
+
+.expedition-cards {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+}
+
+.card1 {
+    display: flex;
+    flex-direction: column;
+    background-color: #24361f;
+    background-size: cover;
+    min-height: 400px;
+    width: 25%;
+    flex: 1;
+    min-width: 0;
+    padding-bottom: 15px;
+}
+
+
+
+img[class="image1.1"] {
+    display: block;
+    height: 180px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.c1 {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+    color: gray;
+    font-size: 10px;
+    padding: 12px;
+    margin: 0;
+}
+
+.c2 {
+    color: white;
+    font-size: 16px;
+    padding: 0 12px;
+    margin: 5px 0;
+}
+
+.c11 {
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.c12 {
+    color: gray;
+    font-size: 8px;
+}
+
+.card-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 5px;
+    padding: 0 12px 15px;
+}
+
+.card-details p {
+    margin-bottom: 5px;
+}
+
+.card1 hr {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    width: 90%;
+    margin: 15px auto;
+}
+
+.cb {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    background-color: #2b1e1b;
+    min-height: 35px;
+    width: calc(100% - 24px);
+    border-width: 0;
+    border-style: solid;
+    margin: auto 12px 0;
+    padding: 10px;
+    font-size: 10px;
+}
+
+.cb:hover {
+    color: #c6a36a;
+}
+
+.pc {
+    text-align: center;
+    color: white;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+.pc a {
+    color: white;
+}
+
+
+
+
+.atlas-mp4 {
+    background-color: #24361f;
+    background-size: cover;
+    min-height: 30vh;
+    width: 100%;
+    padding: 40px;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding-bottom: 30px;
+}
+
+.footer-about {
+    width: 45%;
+}
+
+.footer-nav {
+    width: 25%;
+}
+
+.footer-connect {
+    width: 30%;
+}
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.compass {
+    color: #c6a36a;
+    font-size: 30px;
+}
+
+.footer-brand h2 {
+    color: white;
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    margin: 0;
+}
+
+.footer-brand h2 span {
+    color: #c6a36a;
+}
+
+.footer-description {
+    color: lightgray;
+    font-family: "Roboto", sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-nav h2,
+.footer-connect h2 {
+    color: white;
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+}
+
+.unordered-list {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.unordered-list li {
+    margin-bottom: 10px;
+}
+
+.footer-nav a,
+.footer-connect a {
+    color: lightgray;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.footer-nav a:hover,
+.footer-connect a:hover {
+    color: white;
+}
+
+.footer-connect p {
+    color: lightgray;
+    font-size: 12px;
+}
+
+.footer-line {
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 20px 0;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-bottom p {
+    color: lightgray;
+    font-size: 10px;
+}
+
+
+
+
+@media (max-width: 1000px) {
+
+    .expedition-cards {
+        flex-wrap: wrap;
+    }
+
+    .card1 {
+        width: 48%;
+        flex: 1 1 45%;
+    }
+
+    .philosophy-row {
+        gap: 30px;
+    }
+
+    .image2 {
+        height: 350px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .atlas-mp1 {
+        padding: 15px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .navbar-brand {
+        font-size: 23px;
+    }
+
+    .nav-toggle-label {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+    }
+
+    .nav-toggle-label span {
+        height: 2px;
+        width: 25px;
+        background-color: white;
+    }
+
+    .nav-menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+        padding: 20px;
+        background-color: #24361f;
+    }
+
+    .nav-toggle:checked~.nav-menu {
+        display: flex;
+    }
+
+    .hero-content {
+        margin: 50px auto;
+    }
+
+    .p1 {
+        font-size: 18px;
+    }
+
+    .h1 {
+        font-size: 55px;
+    }
+
+    .bl {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .atlas-mp2 {
+        padding: 30px 20px;
+    }
+
+    .philosophy-row {
+        flex-direction: column;
+    }
+
+    .philosophy-text,
+    .philosophy-image {
+        width: 100%;
+    }
+
+    .op1 {
+        font-size: 30px;
+    }
+
+    .op2 {
+        font-size: 15px;
+    }
+
+    .image2 {
+        height: 300px;
+    }
+
+    .atlas-mp3 {
+        padding: 30px 20px;
+    }
+
+    .expedition-cards {
+        flex-direction: column;
+    }
+
+    .card1 {
+        width: 100%;
+        flex: 1 1 100%;
+    }
+
+    img[class="image1.1"] {
+        height: 220px;
+    }
+
+    .rp1 {
+        font-size: 30px;
+    }
+
+    .atlas-mp4 {
+        padding: 30px 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .footer-about,
+    .footer-nav,
+    .footer-connect {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}
